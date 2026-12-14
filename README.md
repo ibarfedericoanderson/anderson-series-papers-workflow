@@ -1,5 +1,7 @@
 # anderson-series-papers-workflow
 
+[![DOI](https://zenodo.org/badge/github/1496173572.svg)](https://doi.org/10.5281/zenodo.25191210)
+
 Supplementary material for the manuscript "A human-in-the-loop, script-checked workflow for producing mathematical papers with an AI assistant: design and evidence from a number-theory case study" (IntechOpen, AI, Computer Science and Robotics Technology).
 
 ## Contents
@@ -14,3 +16,10 @@ Ibar Federico Anderson, Universidad Nacional de La Plata. ORCID: 0000-0002-9732-
 ## Licence
 
 MIT (see `LICENSE`).
+
+## DOI / Citation
+
+- Concept DOI (latest version): https://doi.org/10.5281/zenodo.25191210
+- Version DOI (`v1.0.0`): https://doi.org/10.5281/zenodo.25191211
+
+> Anderson, I. F. (2026). *Anderson series papers workflow: AI skill and Python verification scripts* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25191211

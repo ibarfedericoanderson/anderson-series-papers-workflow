@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this material, please cite it as below."
+title: "anderson-series-papers-workflow: skill rules and conversion script for an AI-assisted workflow for mathematical papers"
+type: software
+authors:
+  - family-names: "Anderson"
+    given-names: "Ibar Federico"
+    orcid: "https://orcid.org/0000-0002-9732-3660"
+    affiliation: "Universidad Nacional de La Plata"
+license: MIT
+version: 1.0.0
+date-released: 2026-12-14
+repository-code: "https://github.com/ibarfedericoanderson/anderson-series-papers-workflow"
